@@ -1,0 +1,4 @@
+.env
+kepes.txt
+__pycache__/
+*.pyc
